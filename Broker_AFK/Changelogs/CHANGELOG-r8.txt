@@ -1,0 +1,4 @@
+Broker_AFK r8
+
+- Add autocancel on talking only.
+- Add name recognition.

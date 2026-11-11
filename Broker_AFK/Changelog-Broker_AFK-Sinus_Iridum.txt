@@ -1,0 +1,15 @@
+Broker_AFK WotLK 3.3.5a fork
+Maintainer: Sinus_Iridum
+Fork version: 1.00.000
+Forked from original Broker_AFK 1.6
+
+1.00.000 - WotLK compatibility baseline
+- Target WoW 3.3.5a (Interface 30300).
+- Preserve original standard addon Version metadata at 1.6.
+- Add separate X-Fork-Version and fork provenance metadata.
+- Replace unsupported IsChatAFK()/IsChatDND() status checks with Wrath-compatible player status helpers using UnitIsAFK()/UnitIsDND().
+- Bundle LibDataBroker-1.1 so Broker_AFK no longer depends on unrelated addons to provide it at runtime.
+- Discover outdoor PvP areas dynamically instead of assuming exactly two entries.
+- Register the LDB/minimap object before the first full status refresh, improving startup resilience.
+- Fix an undefined debug variable in autoclearMode().
+- Fix a leaked global variable in the auto-reply channel options builder.

@@ -1,0 +1,3 @@
+Broker_AFK r28
+
+- Add a config option for the minimap icon.

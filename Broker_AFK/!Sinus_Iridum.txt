@@ -1,0 +1,90 @@
+Broker_AFK for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/Broker-AFK-WotLK
+
+v1.00.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.00.000
+- Fixed undefined values in status clearing and auto-reply settings.
+
+v1.6
+- Add a config option for the minimap icon.
+- Add dnd/afk notify coalescing.
+- Add a config cmd.
+
+r33
+- Release details unavailable.
+
+r32
+- Release details unavailable.
+
+r30
+- Release details unavailable.
+
+r28
+- Add a config option for the minimap icon.
+
+r26
+- Add dnd/afk notify coalescing.
+
+r25
+- Release details unavailable.
+
+r24
+- Release details unavailable.
+
+r23
+- Add a config cmd.
+
+r21
+- Release details unavailable.
+
+r20
+- Add a disable check to reminder win.
+
+r19
+- Add an away reminder window.
+
+r17
+- Add afk and idle alerts.
+
+r16
+- Release details unavailable.
+
+r14
+- Release details unavailable.
+
+r12
+- Release details unavailable.
+
+r11
+- Added auto-busy feature.
+
+r9
+- Fix profile handling and aliases config.
+
+r8
+- Add autocancel on talking only.
+- Add name recognition.
+
+r7
+- Add aceconfig configuration.
+
+r6
+- Release details unavailable.
+
+r5
+- Release details unavailable.
+
+r3
+- Release details unavailable.
+
+r2
+- Release details unavailable.
+
+r1
+- Release details unavailable.
+

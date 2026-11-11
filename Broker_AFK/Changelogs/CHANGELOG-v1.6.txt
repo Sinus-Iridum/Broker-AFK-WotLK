@@ -1,0 +1,5 @@
+Broker_AFK v1.6
+
+- Add a config option for the minimap icon.
+- Add dnd/afk notify coalescing.
+- Add a config cmd.
